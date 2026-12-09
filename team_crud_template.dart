@@ -49,7 +49,7 @@ const IconData itemIcon = Icons.live_help;
 
 /// 5. Your team theme accent color
 /// Examples: Color(0xFF0E7C86) [Teal], Color(0xFF2563EB) [Blue], Color(0xFF7C3AED) [Purple]
-const Color themeColor = Color(0x4C3D19);
+const Color themeColor = Color.fromARGB(0, 34, 107, 14);
 
 /// 6. Category / Tag options for your team app
 /// Examples:
@@ -154,9 +154,9 @@ class TeamApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(
           seedColor: themeColor,
           primary: themeColor,
-          surface: const Color(0xFFF7F2EC),
+          surface: const Color.fromARGB(255, 149, 236, 115),
         ),
-        scaffoldBackgroundColor: const Color(0xFFF7F2EC),
+        scaffoldBackgroundColor: const Color.fromARGB(255, 9, 141, 29),
       ),
       home: const WelcomeScreen(),
     );
@@ -235,7 +235,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF1A1A2E), // Alta Dark Design Token
+      backgroundColor: const Color.fromARGB(255, 43, 84, 52), // Alta Dark Design Token
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -251,7 +251,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                         Container(
                           padding: const EdgeInsets.all(20),
                           decoration: BoxDecoration(
-                            color: themeColor.withValues(alpha: 0.2),
+                            color: const Color.fromARGB(0, 118, 232, 87).withValues(alpha: 0.2),
                             shape: BoxShape.circle,
                             border: Border.all(color: themeColor, width: 2),
                           ),
@@ -265,7 +265,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                           style: TextStyle(
                             fontSize: 32,
                             fontWeight: FontWeight.bold,
-                            color: Colors.white,
+                            color: Color.fromARGB(255, 23, 251, 133),
                             letterSpacing: 0.5,
                           ),
                         ),
@@ -298,7 +298,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                                 style: TextStyle(
                                   fontSize: 18,
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xFF1E293B),
+                                  color: Color.fromARGB(255, 126, 221, 166),
                                 ),
                               ),
                               const SizedBox(height: 6),
@@ -363,7 +363,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                             borderRadius: BorderRadius.circular(8),
                           ),
                           child: const Text(
-                            'Strategy 2: Lightweight Welcome Shell → Core Engine Router',
+                            'Welcome!',
                             style: TextStyle(fontSize: 11, color: Colors.white70),
                           ),
                         ),
@@ -455,7 +455,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
             colorScheme: const ColorScheme.light(
               primary: themeColor,
               onPrimary: Colors.white,
-              onSurface: Color(0xFF1E293B),
+              onSurface: Color.fromARGB(255, 30, 59, 40),
             ),
           ),
           child: child!,
@@ -575,8 +575,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
             child: Center(
               child: Badge.count(
                 count: activeCount,
-                backgroundColor: const Color(0xFFFFD166), // Yellow Accent
-                textColor: const Color(0xFF1E293B),
+                backgroundColor: const Color.fromARGB(255, 11, 105, 54), // Yellow Accent
+                textColor: const Color.fromARGB(255, 32, 71, 27),
                 child: IconButton(
                   icon: const Icon(Icons.notifications_outlined),
                   tooltip: '$activeCount active $itemNoun(s)',
